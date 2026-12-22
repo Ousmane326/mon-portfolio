@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio d'Ousmane Kebe, étudiant en Master 2 Cryptographie Mathématique (CRYPTIS) à l'Université de Limoges. Cryptographie, cybersécurité, développement C et Python.">
+  <meta name="theme-color" content="#101a2b">
+  <title>Ousmane Kebe — Mathématiques & cryptographie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <canvas id="crypto-canvas" aria-hidden="true"></canvas>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Retour à l'accueil"><span class="brand-mark">OK</span><span>OUSMANE KEBE</span></a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#apropos">À propos</a>
+      <a href="#projets">Projets</a>
+      <a href="#competences">Compétences</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact" class="nav-contact">Me contacter ↗</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero section" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> MASTER 2 CRYPTIS · UNIVERSITÉ DE LIMOGES</p>
+        <h1>Les mathématiques<br>pour <em>comprendre</em> le monde.</h1>
+        <p class="hero-lead">Je suis Ousmane Kebe, étudiant en cryptographie mathématique. J’étudie les structures algébriques, les codes correcteurs et les algorithmes qui permettent de concevoir des systèmes numériques fiables.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projets">Découvrir mes projets <span>↘</span></a>
+          <a class="button button-ghost" href="assets/CV_Ousmane_Kebe.pdf" target="_blank" rel="noopener">Consulter mon CV ↗</a>
+        </div>
+        <div class="hero-meta">
+          <span><b>01</b> Cryptographie</span>
+          <span><b>02</b> Développement</span>
+          <span><b>03</b> Mathématiques appliquées</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Animation abstraite de cryptographie et de mathématiques">
+        <div class="hero-glow"></div><div class="math-symbol symbol-one">∑</div><div class="math-symbol symbol-two">∫</div><div class="math-symbol symbol-three">ℤ₂</div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core"><span>F₂</span><small>SECURE<br>BY DESIGN</small></div><div class="core-ring"></div>
+        <span class="float-tag tag-a">RSA</span><span class="float-tag tag-b">QC-MDPC</span>
+        <span class="float-tag tag-c">C / PYTHON</span><span class="float-tag tag-d">01 10 01</span>
+        <div class="art-grid"></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Domaines">
+      <div>CRYPTOGRAPHIE <span>✳</span> CYBERSÉCURITÉ <span>✳</span> ALGORITHMIQUE <span>✳</span> RECHERCHE APPLIQUÉE <span>✳</span> CRYPTOGRAPHIE POST-QUANTIQUE <span>✳</span></div>
+    </section>
+
+    <section class="section about reveal" id="apropos">
+      <div class="section-heading"><p class="eyebrow">01 / À PROPOS</p><h2>Comprendre les fondements.<br><em>Construire des solutions.</em></h2></div>
+      <div class="about-content">
+        <p class="big-copy">Mon parcours se situe à la rencontre des mathématiques et de l’informatique, avec un intérêt particulier pour la conception et l’étude de mécanismes cryptographiques.</p>
+        <p>En Master 2 Cryptographie Mathématique (CRYPTIS) à l’Université de Limoges, je développe mes connaissances en algèbre, arithmétique modulaire, théorie des codes et sécurité informatique. Mes projets universitaires m’ont amené à implémenter des algorithmes en C et Python, à utiliser SageMath et OpenSSL, et à analyser le comportement de solutions cryptographiques.</p>
+        <p>Je recherche un <strong>stage de 4 à 6 mois à partir de mars 2027</strong>, en cryptographie, cybersécurité, développement logiciel ou recherche et développement.</p>
+        <div class="availability"><span class="availability-dot"></span><div><strong>Ouvert aux opportunités de stage</strong><small>France · 4 à 6 mois · À partir de mars 2027</small></div></div>
+      </div>
+    </section>
+
+    <section class="section projects-section reveal" id="projets">
+      <div class="section-heading split-heading"><div><p class="eyebrow">02 / SÉLECTION</p><h2>Projets <em>académiques</em></h2></div><p class="heading-note">Six projets académiques, de la théorie mathématique à l’implémentation.</p></div>
+      <div class="project-filters" role="group" aria-label="Filtrer les projets">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">Tous les projets <span>06</span></button>
+        <button class="filter-btn" data-filter="crypto" aria-pressed="false">Cryptographie <span>03</span></button>
+        <button class="filter-btn" data-filter="dev" aria-pressed="false">Développement <span>01</span></button>
+        <button class="filter-btn" data-filter="math" aria-pressed="false">Maths & data <span>02</span></button>
+      </div>
+      <div class="project-grid">
+        <article class="project-card" data-category="crypto">
+          <div class="project-top"><span class="project-number">01</span><span class="project-type">CRYPTographie · C</span></div>
+          <div class="project-visual visual-code"><div class="code-window"><div class="window-dots">● ● ●</div><code><span>01</span> syndrome = H · eᵀ<br><span>02</span> gaussian_elimination(F₂)<br><span>03</span> decode_bitflip()<br><span>04</span> verify(message)</code></div><span class="visual-caption">POST-QUANTUM STUDY</span></div>
+          <h3>Cryptographie basée sur les codes correcteurs</h3>
+          <p>Étude et implémentation de l’algorithme ISD de Prange et d’un système QC-MDPC inspiré de BIKE-2. Travail sur l’élimination de Gauss sur F₂ et le décodage itératif BitFlip.</p>
+          <div class="tags"><span>C</span><span>ISD</span><span>QC-MDPC</span><span>BIKE-2</span><span>BitFlip</span></div>
+          <p class="project-foot">Master 1 CRYPTIS · 2025–2026</p>
+        </article>
+        <article class="project-card" data-category="crypto">
+          <div class="project-top"><span class="project-number">02</span><span class="project-type">RECHERCHE · PYTHON</span></div>
+          <div class="project-visual visual-secret"><div class="secret-symbol">S = f(0)</div><div class="secret-lines"><i></i><i></i><i></i><i></i></div><span class="visual-caption">SECRET SHARING / PIR</span></div>
+          <h3>PIR & partage de secret</h3>
+          <p>Étude du schéma de Shamir, de l’interpolation de Lagrange, des VSSS, LSSS/MSP, des codes de Reed-Solomon et des matroïdes. Implémentation d’un protocole PIR.</p>
+          <div class="tags"><span>Python</span><span>SageMath</span><span>Shamir</span><span>PIR</span></div>
+          <p class="project-foot">Master 1 CRYPTIS · 2025–2026</p>
+        </article>
+        <article class="project-card" data-category="crypto">
+          <div class="project-top"><span class="project-number">03</span><span class="project-type">CYBERSÉCURITÉ · C</span></div>
+          <div class="project-visual visual-rsa"><div class="rsa-lock">⌑</div><div class="rsa-label">RSA <span>↔</span> TLS? </div><span class="visual-caption">CLIENT / SERVER</span></div>
+          <h3>Système de chiffrement RSA client-serveur</h3>
+          <p>Développement d’un moteur cryptographique RSA avec OpenSSL et exponentiation modulaire en C. Mise en place d’une architecture TCP multithread pour des échanges chiffrés.</p>
+          <div class="tags"><span>C</span><span>OpenSSL</span><span>RSA</span><span>TCP</span></div>
+          <p class="project-foot">Master 1 · 2025–2026</p>
+        </article>
+        <article class="project-card" data-category="dev">
+          <div class="project-top"><span class="project-number">04</span><span class="project-type">ALGORITHMIQUE · C</span></div>
+          <div class="project-visual visual-game"><div class="game-board"><b>01</b><b>02</b><b>03</b><b>04</b><b>05</b><b>06</b></div><span class="visual-caption">STATE MACHINE</span></div>
+          <h3>Jeu de rôles interactif</h3>
+          <p>Développement d’un moteur de jeu en C reposant sur les listes chaînées, les pointeurs et un automate de tours. Gestion des combats et sérialisation des états sur fichier.</p>
+          <div class="tags"><span>C</span><span>Makefile</span><span>Structures de données</span></div>
+          <p class="project-foot">Licence / Master 1 · 2025–2026</p>
+        </article>
+        <article class="project-card" data-category="math">
+          <div class="project-top"><span class="project-number">05</span><span class="project-type">STATISTIQUES · R</span></div>
+          <div class="project-visual visual-stats"><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="visual-caption">DATA & INFERENCE</span></div>
+          <h3>Étude statistique – Tabagisme maternel</h3>
+          <p>Analyse de données à travers des statistiques descriptives, des tests d’hypothèses et le calcul d’intervalles de confiance.</p>
+          <div class="tags"><span>R</span><span>Statistiques</span><span>Tests d’hypothèses</span></div>
+          <p class="project-foot">Master 1 · 2025–2026</p>
+        </article>
+        <article class="project-card" data-category="math">
+          <div class="project-top"><span class="project-number">06</span><span class="project-type">MODÉLISATION · PYTHON</span></div>
+          <div class="project-visual visual-math"><div class="math-equation">dy/dt = f(y)</div><span class="visual-caption">DYNAMICAL SYSTEMS</span></div>
+          <h3>Modélisation par équations différentielles</h3>
+          <p>Étude du modèle logistique et du modèle proie-prédateur de Lotka-Volterra, avec implémentation de la méthode numérique d’Euler.</p>
+          <div class="tags"><span>Python</span><span>EDO</span><span>Modélisation</span></div>
+          <p class="project-foot">Licence 3 · 2024–2025</p>
+        </article>
+      </div>
+      <p class="project-disclaimer">Les projets présentés sont des travaux académiques. Les liens vers les dépôts de code seront ajoutés lorsqu’ils seront publics et vérifiés.</p>
+    </section>
+
+    <section class="section skills-section reveal" id="competences">
+      <div class="section-heading"><p class="eyebrow">03 / SAVOIR-FAIRE</p><h2>Compétences <em>techniques</em></h2></div>
+      <div class="skills-grid">
+        <div class="skill-block"><span class="skill-icon">⌘</span><h3>Cryptographie & sécurité</h3><p>RSA · Cryptographie basée sur les codes · Partage de secret · Shamir · BIKE-2 · MDPC · ISD · BitFlip · OpenSSL</p></div>
+        <div class="skill-block"><span class="skill-icon">⟨/⟩</span><h3>Programmation</h3><p>C · Python · Algorithmique · Programmation client-serveur · Multithreading</p></div>
+        <div class="skill-block"><span class="skill-icon">∑</span><h3>Mathématiques</h3><p>Algèbre linéaire et abstraite · Arithmétique modulaire · Corps finis · Théorie des codes · Probabilités · Statistiques</p></div>
+        <div class="skill-block"><span class="skill-icon">◫</span><h3>Calcul & outils</h3><p>SageMath · R · Octave · Git · GitHub · GitLab · Makefile · LaTeX · CSS</p></div>
+      </div>
+      <div class="languages"><strong>Langues</strong><span>Français — courant</span><span>Anglais — intermédiaire</span><span>Arabe — lecture et écriture</span></div>
+    </section>
+
+    <section class="section journey reveal" id="parcours">
+      <div class="section-heading"><p class="eyebrow">04 / PARCOURS</p><h2>Formation & <em>engagement</em></h2></div>
+      <div class="timeline">
+        <div class="timeline-item current"><span class="timeline-date">2026 — 2027</span><div><h3>Master 2 Cryptographie Mathématique (CRYPTIS)</h3><p>Université de Limoges · France</p><span class="timeline-status">En cours</span></div></div>
+        <div class="timeline-item"><span class="timeline-date">2025 — 2026</span><div><h3>Master 1 Cryptographie Mathématique (CRYPTIS)</h3><p>Université de Limoges · France</p></div></div>
+        <div class="timeline-item"><span class="timeline-date">2024 — 2025</span><div><h3>Licence de Mathématiques</h3><p>Université de Limoges · France</p></div></div>
+        <div class="timeline-item"><span class="timeline-date">2021 — 2024</span><div><h3>Licence de Mathématiques</h3><p>Université Cheikh Anta Diop · Dakar, Sénégal</p></div></div>
+        <div class="timeline-item"><span class="timeline-date">2025 — 2026</span><div><h3>Vice-président</h3><p>Association des Étudiants Sénégalais de Limoges</p><small>Engagement associatif</small></div></div>
+      </div>
+    </section>
+
+    <section class="cta-section reveal" id="contact">
+      <div class="cta-inner">
+        <p class="eyebrow">05 / CONTACT</p>
+        <h2>La théorie vous<br><em>intéresse aussi ?</em></h2>
+        <p>Échangeons autour d’un stage, d’un sujet de recherche ou d’un projet à l’intersection des mathématiques et de l’informatique.</p>
+        <a class="button button-light" href="mailto:ousmane.kebe@etu.unilim.fr?subject=Opportunit%C3%A9%20de%20stage">ousmane.kebe@etu.unilim.fr ↗</a>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/ousmane-k%C3%A9b%C3%A9-144b85260/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="assets/CV_Ousmane_Kebe.pdf" target="_blank" rel="noopener">Télécharger mon CV ↗</a>
+          <a href="tel:+33695159819">+33 6 95 15 98 19</a>
+        </div>
+      </div>
+      <div class="cta-decoration">OK<span>.</span></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#accueil"><span class="brand-mark">OK</span><span>OUSMANE KEBE</span></a><span>© <span id="year"></span> · Portfolio personnel</span><a href="#accueil">Retour en haut ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
